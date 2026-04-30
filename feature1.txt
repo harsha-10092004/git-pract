@@ -1,2 +1,3 @@
 it is new feature file
 pushd by featue1 branch
+we merged both
